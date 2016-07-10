@@ -16,8 +16,6 @@
   - [X] Add SCRIPT_VERIFY_CLEANSTACK test flag
   - [ ] Add SCRIPT_VERIFY_CHECKLOCKTIMEVERIFY test flag
   - [ ] Add SCRIPT_VERIFY_CHECKSEQUENCEVERIFY test flag
-  - [ ] Add SCRIPT_VERIFY_WITNESS test flag
-  - [ ] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
 - [ ] Add OP_CHECKLOCKTIMEVERIFY 
 - [ ] Add OP_CHECKSEQUENCEVERIFY
 - [x] Check Signature Encoding
@@ -57,3 +55,6 @@
 
 ## Other
 - [ ] Investigate if libbase58 is faster or more efficient
+- [ ] Add script test flags
+  - [ ] Add SCRIPT_VERIFY_WITNESS test flag
+  - [ ] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
