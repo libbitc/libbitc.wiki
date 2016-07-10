@@ -1,0 +1,58 @@
+**Checklist: https://en.bitcoin.it/wiki/Protocol_rules**
+
+## Priority One
+
+- [x] Rebrand picocoin as libbitc
+- [ ] Update all tests with latest from Bitcoin Core
+- [ ] Add script test flags
+  - [x] Add SCRIPT_VERIFY_DERSIG test flag
+  - [x] Add SCRIPT_VERIFY_LOW_S test flag
+  - [ ] Add SCRIPT_VERIFY_NULLDUMMY test flag
+  - [x] Add SCRIPT_VERIFY_SIGPUSHONLY test flag
+  - [x] Add SCRIPT_VERIFY_MINIMALDATA test flag
+  - [x] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_NOPS test flag
+  - [X] Add SCRIPT_VERIFY_CLEANSTACK test flag
+  - [ ] Add SCRIPT_VERIFY_CHECKLOCKTIMEVERIFY test flag
+  - [ ] Add SCRIPT_VERIFY_CHECKSEQUENCEVERIFY test flag
+- [ ] Add OP_CHECKLOCKTIMEVERIFY 
+- [ ] Add OP_CHECKSEQUENCEVERIFY
+- [x] Check Signature Encoding
+  - [x] Add IsValidSignatureEncoding check
+  - [x] Add IsLowDERSignature check
+  - [x] Add IsDefinedHashtypeSignature check
+- [x] Check PubKey Encoding
+  - [x] Add IsCompressedOrUncompressedPubKey check
+  - [x] Add IsCanonicalPubKey check
+- [x] Create separate crypto convenience library (libitccrypto)
+
+## Priority Two
+- [ ] Create separate wallet library
+  - [ ] Use logdb for wallet
+- [ ] Expand client framework
+- [ ] Investigate using LMDB for block datase
+
+## Priority Three
+- [ ] Investigate using Sipa's CTAES lib
+- [ ] Move blkdb_locator out of net.c
+- [ ] Add a simple logging framework
+- [ ] Add a simple error handling framework
+- [ ] Add net tests
+- [ ] Add client tests (bitsy, brd etc.)
+- [ ] Introduce hashing-only serialization mode in script_eval.c
+- [ ] Find and delete OP_CODESEPARATOR from scriptCode
+- [ ] Tidy up includes
+- [ ] Move test data into test/data directory
+- [ ] block sigops total, not just count them.
+- [ ] difficulty.
+- [ ] subsidy.
+- [ ] median time.
+- [ ] reorg.
+- [ ] TX_SCRIPTHASH
+- [ ] TX_MULTISIG
+- [ ] peerman: fix bn_group()
+
+## Other
+- [ ] Investigate if libbase58 is faster or more efficient
+- [ ] Add script test flags
+  - [ ] Add SCRIPT_VERIFY_WITNESS test flag
+  - [ ] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
