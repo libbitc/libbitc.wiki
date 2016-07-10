@@ -20,7 +20,6 @@
   - [ ] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
 - [ ] Add OP_CHECKLOCKTIMEVERIFY 
 - [ ] Add OP_CHECKSEQUENCEVERIFY
-- [ ] 
 - [x] Check Signature Encoding
   - [x] Add IsValidSignatureEncoding check
   - [x] Add IsLowDERSignature check
