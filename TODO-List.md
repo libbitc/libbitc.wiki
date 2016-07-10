@@ -1,5 +1,3 @@
-# TODO List
-
 **Checklist: https://en.bitcoin.it/wiki/Protocol_rules**
 
 ## Priority One
