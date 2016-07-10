@@ -13,12 +13,14 @@
   - [x] Add SCRIPT_VERIFY_SIGPUSHONLY test flag
   - [x] Add SCRIPT_VERIFY_MINIMALDATA test flag
   - [x] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_NOPS test flag
-  - [ ] Add SCRIPT_VERIFY_CLEANSTACK test flag
+  - [X] Add SCRIPT_VERIFY_CLEANSTACK test flag
   - [ ] Add SCRIPT_VERIFY_CHECKLOCKTIMEVERIFY test flag
   - [ ] Add SCRIPT_VERIFY_CHECKSEQUENCEVERIFY test flag
   - [ ] Add SCRIPT_VERIFY_WITNESS test flag
   - [ ] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
-- [ ] Expand script checking functionality
+- [ ] Add OP_CHECKLOCKTIMEVERIFY 
+- [ ] Add OP_CHECKSEQUENCEVERIFY
+- [ ] 
 - [x] Check Signature Encoding
   - [x] Add IsValidSignatureEncoding check
   - [x] Add IsLowDERSignature check
@@ -26,7 +28,7 @@
 - [x] Check PubKey Encoding
   - [x] Add IsCompressedOrUncompressedPubKey check
   - [x] Add IsCanonicalPubKey check
-- [x] Create separate crypro convenience library (libitccrypto)
+- [x] Create separate crypto convenience library (libitccrypto)
 
 ## Priority Two
 - [ ] Create separate wallet library
