@@ -1,5 +1,3 @@
-**Checklist: https://en.bitcoin.it/wiki/Protocol_rules**
-
 ## Priority One
 
 - [x] Rebrand picocoin as libbitc
@@ -23,6 +21,7 @@
 - [x] Check PubKey Encoding
   - [x] Add IsCompressedOrUncompressedPubKey check
   - [x] Add IsCanonicalPubKey check
+- [ ] Add automatically generated script test cases
 - [x] Create separate crypto convenience library (libitccrypto)
 
 ## Priority Two
@@ -42,6 +41,7 @@
 - [ ] Find and delete OP_CODESEPARATOR from scriptCode
 - [ ] Tidy up includes
 - [ ] Move test data into test/data directory
+- [ ] Add a libbitc.pc file
 - [ ] block sigops total, not just count them.
 - [ ] difficulty.
 - [ ] subsidy.
@@ -56,3 +56,5 @@
 - [ ] Add script test flags
   - [ ] Add SCRIPT_VERIFY_WITNESS test flag
   - [ ] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
+
+**Checklist: https://en.bitcoin.it/wiki/Protocol_rules**
