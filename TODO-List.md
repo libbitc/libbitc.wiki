@@ -10,10 +10,10 @@
   - [x] Add SCRIPT_VERIFY_MINIMALDATA test flag
   - [x] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_NOPS test flag
   - [X] Add SCRIPT_VERIFY_CLEANSTACK test flag
-  - [ ] Add SCRIPT_VERIFY_CHECKLOCKTIMEVERIFY test flag
-  - [ ] Add SCRIPT_VERIFY_CHECKSEQUENCEVERIFY test flag
-- [ ] Add OP_CHECKLOCKTIMEVERIFY 
-- [ ] Add OP_CHECKSEQUENCEVERIFY
+  - [X] Add SCRIPT_VERIFY_CHECKLOCKTIMEVERIFY test flag
+  - [X] Add SCRIPT_VERIFY_CHECKSEQUENCEVERIFY test flag
+- [x] Add OP_CHECKLOCKTIMEVERIFY 
+- [x] Add OP_CHECKSEQUENCEVERIFY
 - [x] Check Signature Encoding
   - [x] Add IsValidSignatureEncoding check
   - [x] Add IsLowDERSignature check
