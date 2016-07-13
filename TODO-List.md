@@ -42,6 +42,7 @@
 - [ ] Tidy up includes
 - [ ] Move test data into test/data directory
 - [ ] Add a libbitc.pc file
+- [ ] Add a Debian package files
 - [ ] block sigops total, not just count them.
 - [ ] difficulty.
 - [ ] subsidy.
