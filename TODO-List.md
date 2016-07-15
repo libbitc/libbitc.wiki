@@ -9,9 +9,9 @@
   - [x] Add SCRIPT_VERIFY_SIGPUSHONLY test flag
   - [x] Add SCRIPT_VERIFY_MINIMALDATA test flag
   - [x] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_NOPS test flag
-  - [X] Add SCRIPT_VERIFY_CLEANSTACK test flag
-  - [X] Add SCRIPT_VERIFY_CHECKLOCKTIMEVERIFY test flag
-  - [X] Add SCRIPT_VERIFY_CHECKSEQUENCEVERIFY test flag
+  - [x] Add SCRIPT_VERIFY_CLEANSTACK test flag
+  - [x] Add SCRIPT_VERIFY_CHECKLOCKTIMEVERIFY test flag
+  - [x] Add SCRIPT_VERIFY_CHECKSEQUENCEVERIFY test flag
 - [x] Add OP_CHECKLOCKTIMEVERIFY 
 - [x] Add OP_CHECKSEQUENCEVERIFY
 - [x] Check Signature Encoding
@@ -41,7 +41,7 @@
 - [ ] Find and delete OP_CODESEPARATOR from scriptCode
 - [ ] Tidy up includes
 - [ ] Move test data into test/data directory
-- [ ] Add a libbitc.pc file
+- [x] Add a libbitc.pc file
 - [ ] Add a Debian package files
 - [ ] block sigops total, not just count them.
 - [ ] difficulty.
