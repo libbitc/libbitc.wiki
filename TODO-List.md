@@ -22,6 +22,7 @@
   - [x] Add IsCompressedOrUncompressedPubKey check
   - [x] Add IsCanonicalPubKey check
 - [ ] Add automatically generated script test cases
+- [ ] Find and delete OP_CODESEPARATOR from scriptCode
 - [x] Create separate crypto convenience library (libitccrypto)
 
 ## Priority Two
@@ -38,7 +39,6 @@
 - [ ] Add net tests
 - [ ] Add client tests (bitsy, brd etc.)
 - [ ] Introduce hashing-only serialization mode in script_eval.c
-- [ ] Find and delete OP_CODESEPARATOR from scriptCode
 - [ ] Tidy up includes
 - [ ] Move test data into test/data directory
 - [x] Add a libbitc.pc file
