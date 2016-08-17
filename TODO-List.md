@@ -24,6 +24,7 @@
 - [ ] Add automatically generated script test cases
 - [ ] Find and delete OP_CODESEPARATOR from scriptCode
 - [x] Create separate crypto convenience library (libitccrypto)
+- [ ] Replace dependency of OpenSSL PRNG ([libfortuna](https://github.com/waitman/libfortuna))
 
 ## Priority Two
 - [ ] Create separate wallet library
@@ -42,7 +43,8 @@
 - [ ] Tidy up includes
 - [ ] Move test data into test/data directory
 - [x] Add a libbitc.pc file
-- [ ] Add a Debian package files
+- [*] Add a Debian package files
+- [*] Add a rpm package files
 - [ ] block sigops total, not just count them.
 - [ ] difficulty.
 - [ ] subsidy.
