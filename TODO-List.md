@@ -2,10 +2,10 @@
 
 - [x] Rebrand picocoin as libbitc
 - [ ] Update all tests with latest from Bitcoin Core
-- [ ] Add script test flags
+- [x] Add script test flags
   - [x] Add SCRIPT_VERIFY_DERSIG test flag
   - [x] Add SCRIPT_VERIFY_LOW_S test flag
-  - [ ] Add SCRIPT_VERIFY_NULLDUMMY test flag
+  - [x] Add SCRIPT_VERIFY_NULLDUMMY test flag
   - [x] Add SCRIPT_VERIFY_SIGPUSHONLY test flag
   - [x] Add SCRIPT_VERIFY_MINIMALDATA test flag
   - [x] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_NOPS test flag
@@ -30,12 +30,10 @@
 - [ ] Create separate wallet library
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
-- [ ] Investigate using LMDB for block datase
+- [ ] Investigate using LMDB for block datbase
 
 ## Priority Three
-- [ ] Investigate using Sipa's CTAES lib
 - [ ] Move blkdb_locator out of net.c
-- [ ] Add a simple logging framework
 - [ ] Add a simple error handling framework
 - [ ] Add net tests
 - [ ] Add client tests (bitsy, brd etc.)
