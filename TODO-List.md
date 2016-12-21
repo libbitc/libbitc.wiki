@@ -24,13 +24,14 @@
 - [ ] Add automatically generated script test cases
 - [ ] Find and delete OP_CODESEPARATOR from scriptCode
 - [x] Create separate crypto convenience library (libitccrypto)
-- [ ] Replace OpenSSL PRNG dependency ([libfortuna](https://github.com/waitman/libfortuna))
+- [x] Replace OpenSSL PRNG dependency ([libfortuna](https://github.com/waitman/libfortuna))
 
 ## Priority Two
 - [ ] Create separate wallet library
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
 - [ ] Investigate using LMDB for block datbase
+- [ ] Replace libevent dependency ([libev](http://software.schmorp.de/pkg/libev.html))
 
 ## Priority Three
 - [ ] Move blkdb_locator out of net.c
@@ -42,7 +43,7 @@
 - [ ] Move test data into test/data directory
 - [x] Add a libbitc.pc file
 - [x] Add a Debian package files
-- [ ] Add a rpm package files
+- [x] Add a rpm package files
 - [ ] block sigops total, not just count them.
 - [ ] difficulty.
 - [ ] subsidy.
