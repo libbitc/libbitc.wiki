@@ -31,7 +31,8 @@
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
 - [ ] Investigate using LMDB for block datbase
-- [ ] Replace libevent dependency ([libev](http://software.schmorp.de/pkg/libev.html))
+- [x] Replace libevent dependency ([libev](http://software.schmorp.de/pkg/libev.html))
+- [x] Replace libjansson dependency ([cJSON](https://github.com/DaveGamble/cJSON))
 
 ## Priority Three
 - [ ] Move blkdb_locator out of net.c
