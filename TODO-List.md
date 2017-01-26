@@ -27,10 +27,10 @@
 - [x] Replace OpenSSL PRNG dependency ([libfortuna](https://github.com/waitman/libfortuna))
 
 ## Priority Two
-- [ ] Create separate wallet library
+- [x] Create separate wallet convenience library (libitcwallet)
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
-- [ ] Investigate using LMDB for block datbase
+- [ ] Investigate using LMDB for block database
 - [x] Replace libevent dependency ([libev](http://software.schmorp.de/pkg/libev.html))
 - [x] Replace libjansson dependency ([cJSON](https://github.com/DaveGamble/cJSON))
 
