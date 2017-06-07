@@ -22,7 +22,7 @@
   - [x] Add IsCompressedOrUncompressedPubKey check
   - [x] Add IsCanonicalPubKey check
 - [ ] Add automatically generated script test cases
-- [ ] Find and delete OP_CODESEPARATOR from scriptCode
+- [x] Find and delete OP_CODESEPARATOR from scriptCode
 - [x] Create separate crypto convenience library (libitccrypto)
 - [x] Replace OpenSSL PRNG dependency ([libfortuna](https://github.com/waitman/libfortuna))
 
