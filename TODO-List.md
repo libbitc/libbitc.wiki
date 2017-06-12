@@ -21,10 +21,11 @@
 - [x] Check PubKey Encoding
   - [x] Add IsCompressedOrUncompressedPubKey check
   - [x] Add IsCanonicalPubKey check
-- [ ] Add automatically generated script test cases
+- [x] Add automatically generated script test cases
 - [x] Find and delete OP_CODESEPARATOR from scriptCode
 - [x] Create separate crypto convenience library (libitccrypto)
 - [x] Replace OpenSSL PRNG dependency ([libfortuna](https://github.com/waitman/libfortuna))
+- [ ] Update tx test cases
 
 ## Priority Two
 - [x] Create separate wallet convenience library (libitcwallet)
