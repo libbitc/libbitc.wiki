@@ -25,9 +25,12 @@
 - [x] Find and delete OP_CODESEPARATOR from scriptCode
 - [x] Create separate crypto convenience library (libitccrypto)
 - [x] Replace OpenSSL PRNG dependency ([libfortuna](https://github.com/waitman/libfortuna))
-- [ ] Update tx test cases
+- [x] Update tx test cases
 
 ## Priority Two
+- [ ] Update tests
+  - [ ] Add sighash tests
+  - [ ] Add more base58 tests
 - [x] Create separate wallet convenience library (libitcwallet)
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
