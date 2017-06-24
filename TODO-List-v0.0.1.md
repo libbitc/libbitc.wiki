@@ -28,9 +28,9 @@
 - [x] Update tx test cases
 
 ## Priority Two
-- [ ] Update tests
-  - [ ] Add sighash tests
-  - [ ] Add more base58 tests
+- [x] Update tests
+  - [x] Add sighash tests
+  - [x] Add more base58 tests
 - [x] Create separate wallet convenience library (libitcwallet)
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
@@ -45,7 +45,7 @@
 - [ ] Add client tests (bitsy, brd etc.)
 - [ ] Introduce hashing-only serialization mode in script_eval.c
 - [ ] Tidy up includes
-- [ ] Move test data into test/data directory
+- [x] Move test data into test/data directory
 - [x] Add a libbitc.pc file
 - [x] Add a Debian package files
 - [x] Add a rpm package files
