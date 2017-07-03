@@ -4,6 +4,9 @@
 - [ ] Add script test flags
   - [ ] Add SCRIPT_VERIFY_WITNESS test flag
   - [ ] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
+  - [ ] Add SCRIPT_VERIFY_MINIMALIF test flag
+  - [ ] Add SCRIPT_VERIFY_NULLFAIL test flag
+  - [ ] Add SCRIPT_VERIFY_WITNESS_PUBKEYTYPE test flag
 
 ## Priority Two
 - [x] Create separate wallet convenience library (libitcwallet)
