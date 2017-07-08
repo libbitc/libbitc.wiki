@@ -13,6 +13,7 @@
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
 - [ ] Use LMDB for block database
+- [ ] Wallet passphrase via file descriptor not environment variable
 
 ## Priority Three
 - [ ] Move blkdb_locator out of net.c
