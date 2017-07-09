@@ -17,6 +17,7 @@
 
 ## Priority Three
 - [ ] Tidy up script_names.c
+- [ ] Update checkpoints.c
 - [ ] Move blkdb_locator out of net.c
 - [ ] Add a simple error handling framework
 - [ ] Add net tests
