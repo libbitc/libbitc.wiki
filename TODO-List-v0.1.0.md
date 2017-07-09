@@ -16,6 +16,7 @@
 - [ ] Wallet passphrase via file descriptor not environment variable
 
 ## Priority Three
+- [ ] Tidy up script_names.c
 - [ ] Move blkdb_locator out of net.c
 - [ ] Add a simple error handling framework
 - [ ] Add net tests
