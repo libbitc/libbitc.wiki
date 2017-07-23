@@ -9,6 +9,7 @@
   - [ ] Add SCRIPT_VERIFY_WITNESS_PUBKEYTYPE test flag
 
 ## Priority Two
+- [ ] Fix up network protocol versioning (version.h)
 - [x] Create separate wallet convenience library (libitcwallet)
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
