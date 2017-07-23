@@ -16,6 +16,7 @@
 - [ ] Wallet passphrase via file descriptor not environment variable
 
 ## Priority Three
+- [ ] Remove unused nHashType from function parameter lists
 - [ ] Tidy up script_names.c
 - [ ] Update checkpoints.c
 - [ ] Move blkdb_locator out of net.c
