@@ -1,12 +1,12 @@
 ## Priority One
 - [ ] Update all tests with latest from Bitcoin Core
-- [ ] Implement SegWit
-- [ ] Add script test flags
-  - [ ] Add SCRIPT_VERIFY_WITNESS test flag
-  - [ ] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
-  - [ ] Add SCRIPT_VERIFY_MINIMALIF test flag
-  - [ ] Add SCRIPT_VERIFY_NULLFAIL test flag
-  - [ ] Add SCRIPT_VERIFY_WITNESS_PUBKEYTYPE test flag
+- [x] Implement SegWit
+- [x] Add script test flags
+  - [x] Add SCRIPT_VERIFY_WITNESS test flag
+  - [x] Add SCRIPT_VERIFY_DISCOURAGE_UPGRADABLE_WITNESS_PROGRAM test flag
+  - [x] Add SCRIPT_VERIFY_MINIMALIF test flag
+  - [x] Add SCRIPT_VERIFY_NULLFAIL test flag
+  - [x] Add SCRIPT_VERIFY_WITNESS_PUBKEYTYPE test flag
 
 ## Priority Two
 - [ ] Fix up network protocol versioning (version.h)
@@ -17,9 +17,9 @@
 - [ ] Wallet passphrase via file descriptor not environment variable
 
 ## Priority Three
-- [ ] Remove unused nHashType from function parameter lists
+- [x] Remove unused nHashType from function parameter lists
 - [ ] Tidy up script_names.c
-- [ ] Update checkpoints.c
+- [x] Update checkpoints.c
 - [ ] Move blkdb_locator out of net.c
 - [ ] Add a simple error handling framework
 - [ ] Add net tests
