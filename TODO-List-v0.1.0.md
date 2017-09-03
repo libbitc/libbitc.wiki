@@ -1,5 +1,5 @@
 ## Priority One
-- [ ] Update all tests with latest from Bitcoin Core
+- [x] Update all tests with latest from Bitcoin Core
 - [x] Implement SegWit
 - [x] Add script test flags
   - [x] Add SCRIPT_VERIFY_WITNESS test flag
