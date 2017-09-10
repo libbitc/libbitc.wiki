@@ -1,7 +1,7 @@
 ## Priority One
-- [ ] Update all tests with latest from Bitcoin Core
-- [ ] Move cJSON code to external module
-- [ ] Move libev code to external module
+- [x] Update all tests with latest from Bitcoin Core
+- [x] Move cJSON code to external module
+- [x] Move libev code to external module
 
 ## Priority Two
 - [ ] Fix up network protocol versioning (version.h)
