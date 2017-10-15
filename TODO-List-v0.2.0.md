@@ -1,6 +1,6 @@
 ## Priority One
-- [ ] Use LMDB for block database
-- [ ] Modularize database code
+- [x] Use LMDB for block database
+- [x] Modularize database code
 - [ ] Update all tests with latest from Bitcoin Core
 
 ## Priority Two
