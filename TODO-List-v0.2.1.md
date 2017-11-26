@@ -1,7 +1,7 @@
 ## Priority One
-- [ ] Fix up network protocol versioning (version.h)
-- [ ] Tidy up script_names.c
-- [ ] Fix defects in db.c highlighted by Coverity
+- [x] Fix up network protocol versioning (version.h)
+- [x] Tidy up script_names.c
+- [x] Fix defects in db.c highlighted by Coverity
 - [ ] Update all tests with latest from Bitcoin Core
 
 ## Priority Two
