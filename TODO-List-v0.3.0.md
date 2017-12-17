@@ -1,5 +1,8 @@
 ## Priority One
-- [ ] Separate block and tx code into a primitives directory
+- [ ] Re-organize code
+  - [ ] Separate block and tx code into a primitives subdirectory
+  - [ ] Move lib/message.c into net library
+  - [ ] Move script code into a script subdirectory
 - [ ] Update network version
 - [ ] Update all tests with latest from Bitcoin Core
 
