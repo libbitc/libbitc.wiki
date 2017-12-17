@@ -1,12 +1,13 @@
 ## Priority One
 - [ ] Re-organize code
-  - [ ] Separate block and tx code into a primitives subdirectory
-  - [ ] Move lib/message.c into net library
-  - [ ] Move script code into a script subdirectory
+  - [x] Separate block and tx code into a primitives subdirectory
+  - [x] Move script code into a script subdirectory
 - [ ] Update network version
 - [ ] Update all tests with latest from Bitcoin Core
 
 ## Priority Two
+- [ ] Re-organize code
+  - [ ] Move lib/message.c into net library
 - [x] Create separate wallet convenience library (libitcwallet)
   - [ ] Use logdb for wallet
 - [ ] Expand client framework
