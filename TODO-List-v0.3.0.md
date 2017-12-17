@@ -1,5 +1,5 @@
 ## Priority One
-- [ ] Separate block and tx code into a primatives directory
+- [ ] Separate block and tx code into a primitives directory
 - [ ] Update network version
 - [ ] Update all tests with latest from Bitcoin Core
 
